@@ -73,7 +73,7 @@ function hung_render_network_dashboard() {
                 <td>{$last_activity}</td>
               </tr>";
 
-        // QUAY LẠI NGỮ CẢNH CŨ (CỰC KỲ QUAN TRỌNG)
+        // QUAY LẠI NGỮ CẢNH CŨ (CỰC KỲ QUAN   TRỌNG)
         restore_current_blog();
     }
 
